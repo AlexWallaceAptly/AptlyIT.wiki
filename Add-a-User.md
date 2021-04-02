@@ -17,7 +17,13 @@ Note: If the new account's primary email address matches an existing Google Acco
 (Optional) To send account information to the user, click **Email user sign-in info**. If you entered a secondary email address for the new user, it appears automatically in the Email field. Use the secondary email, or update it to another email, then click Send to send the new user their login info.
 
 ### Coursera
-
+    
+    Open Coursera and click on your User Profile in the top right
+    Select educator admin
+    Select Institution
+    Select the institution you want to add the user to i.e. Aptly or Facebook then click settings * *note* You can only add the user to one institution at a time
+    Click the blue add staff button then copy and paste the User's email into the box.
+    Select the desired roles then click add
 
 ### Zoom
 
