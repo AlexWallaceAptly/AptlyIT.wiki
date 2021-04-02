@@ -1,6 +1,6 @@
 # On this page is a list of common issues such as adding new users to google workspace or creating an email alias under a separate domain.
 
-### ## Adding a new User to Google Workspace
+### Adding a new User to Google Workspace
 
 1. Open your Google Admin console.
 2. Go to Users.
@@ -17,4 +17,15 @@ Note: If the new account's primary email address matches an existing Google Acco
 (Optional) To paste the password somewhere, such as in a Google Chat conversation with the user, click Click to copy password.
 (Optional) To send account information to the user, click Email user sign-in info. If you entered a secondary email address for the new user, it appears automatically in the Email field. Use the secondary email, or update it to another email, then click Send to send the new user their login info.
 
-Adding an alias under a new domain name
+### Adding an alias under a new domain name
+You can add up to 30 aliases for each user, at no extra cost.
+1. Open Admin Console
+2. Go to Users.
+3. In the Users list, find the user. If you need help, see Find a user account.
+4. Click the user’s name to open their account page.
+5. Click User information and then Alternate email addresses (email aliases). 
+6. Click Alternate email and enter an alternate username (the part of the address that appears before the @ sign).
+    Note: You can't create an alias currently assigned to someone else, either as a primary address or alias.
+    (Optional) If multiple domains have been added in your Admin console, the field to the right of the @ sign is a menu listing available domains. Select a domain for the alias address.
+    Note: Domains added as a domain alias don't appear in this list. A domain alias applies for everyone in your account and can't be customized for a single user.
+    Click Save.
