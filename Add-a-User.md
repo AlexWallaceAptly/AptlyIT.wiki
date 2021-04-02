@@ -12,7 +12,9 @@ Note: ​If you generate a password, it will be longer than the required minimum
 
 Click Add new user.
 
-Note: If the new account's primary email address matches an existing Google Account, you might be prompted to fix the conflict before you can add the user. Learn more about conflicting accounts. (Optional) To paste the password somewhere, such as in a Google Chat conversation with the user, click Click to copy password. (Optional) To send account information to the user, click Email user sign-in info. If you entered a secondary email address for the new user, it appears automatically in the Email field. Use the secondary email, or update it to another email, then click Send to send the new user their login info.
+Note: If the new account's primary email address matches an existing Google Account, you might be prompted to fix the conflict before you can add the user.<br/>
+(Optional) To paste the password somewhere like in a slack conversation with the user, click **Click to copy password**.<br/>
+(Optional) To send account information to the user, click **Email user sign-in info**. If you entered a secondary email address for the new user, it appears automatically in the Email field. Use the secondary email, or update it to another email, then click Send to send the new user their login info.
 
 ### Coursera
 
