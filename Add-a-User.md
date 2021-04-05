@@ -21,17 +21,35 @@ Note: If the new account's primary email address matches an existing Google Acco
     Open Coursera and click on your User Profile in the top right
     Select educator admin
     Select Institution
-    Select the institution you want to add the user to i.e. Aptly or Facebook then click settings * *note* You can only add the user to one institution at a time
+    Select the institution you want to add the user to i.e. Aptly or Facebook then click settings 
     Click the blue add staff button then copy and paste the User's email into the box.
     Select the desired roles then click add
 
-### Zoom
+*note* You can only add the user to one institution at a time
+*note* The user must have a coursera account already made to add them to an institution.
 
+### Zoom
+    From the main zoom.us page select my account in the top right
+    On the left side select account management and then billing from the drop down selections
+    In the middle under the number and type of licenses select  edit current plan
+    Change to the new total number of licenses
+    Select save and continue
+    Go back to my account and select User Management
+    Select Users. If new user select add user if existing select edit next to their name
+    Assign user a license and hit save
 
 ### Adobe
+    Head to adminconsole.adobe.com
+    In the top right under quick links select add user.
+    Add users by their email address and click save
 
+*note* You will need to assign a license for one of the products
+
+#### Assign a License   
+    
 
 ### Slack
-
-
+    In slack Select SophosProductions in the top left
+    In the drop down Select Invite people
+    Add the users email manually or click add from G-Suite in the top right of the dialogue box
 ### 
