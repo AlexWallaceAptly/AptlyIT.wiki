@@ -26,9 +26,11 @@ You can add up to 30 aliases for each user, at no extra cost.
 5. Click User information and then Alternate email addresses (email aliases). 
 6. Click Alternate email and enter an alternate username (the part of the address that appears before the @ sign).
     Note: You can't create an alias currently assigned to someone else, either as a primary address or alias.
-    (Optional) If multiple domains have been added in your Admin console, the field to the right of the @ sign is a menu listing available domains. Select a domain for the alias address.
-    Note: Domains added as a domain alias don't appear in this list. A domain alias applies for everyone in your account and can't be customized for a single user.
-    Click Save.
+7. Click Save.
+
+(Optional) If multiple domains have been added in your Admin console, the field to the right of the @ sign is a menu listing available domains. Select a domain for the alias address.
+Note: Domains added as a domain alias don't appear in this list. A domain alias applies for everyone in your account and can't be customized for a single user.
+    
 
 ### Add Users to a shared drive
     Go to Apps > Google Workspace > Drive and Docs
