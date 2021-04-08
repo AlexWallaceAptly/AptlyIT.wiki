@@ -1,0 +1,4 @@
+##Knowledge from completed requests
+
+#### Difficulty adding non Aptly users as Content Managers
+When adding a user to a shared drive as a content manager it is important to note if said user is a google workspace based account. ![](https://storage.googleapis.com/esp-prod.appspot.com/13037814005?Signature=N8v7KcXaMKlpZMCeG9kf8wkhNBnJGJsQIr7kNkVlQeROh91P6X/Ud7F8ocMUJh3lDirnheIL%2B3zZQ/P0u4T%2BIjhLRsiq6QBvOIV04BO7msGWqCbXg181vGuBra/ngIvrBS3ROz06mdETGl6%2BUUdO9CLrfPDe007eoEAzXbx0iCLkd54vknsSQHYhj9XkuJqd4YULnY0JyOU%2BtZguNubBb2Hl7VAM6fdAIC8N9p9t0UEdWqhAvTskE62zznFz8R6CHPsga/2XOwrbUHzfsF%2Bg5urMow5JeXSnWWA9UriiYQp/oTRKgWXplZ4FcyyR7uLVY2rdm%2BH8Cr4q/R5v/zxRkg%3D%3D&GoogleAccessId=gts-hoolichat-ui@system.gserviceaccount.com&Expires=1617224800) is an example of a project manager attempting to add a user as a content manager.
