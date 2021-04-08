@@ -3,7 +3,6 @@
 | Terms       | Operable definitions                                                                                                                                                                                          |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Coursera          | Offers online training to individuals and organizations        
-|
 | SOW               | Statement of Work                                                                                                                                                                                                                                |
 | SME               | Subject Matter Expert                                                                                                                                                                                                                            |
 | Localization      | local courses specific to countries                                                                                                                                                                                                              |
