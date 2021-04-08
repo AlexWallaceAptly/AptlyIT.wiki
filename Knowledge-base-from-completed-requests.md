@@ -1,5 +1,3 @@
-##Knowledge from completed requests
-
 #### Difficulty adding non Aptly users as Content Managers
 When adding a user to a shared drive as a content manager it is important to note if said user is a google workspace based account. When sharing a folder that's part of a Shared Drive with a non Google account, the highest permission the user can be given is contributor access, this will allow the external user to setup a visitor session to collaborate. However non Google users have the option to upgrade from visitor session to a Google account using their own business email, for those users the system will allow them to have other access levels. 
 
