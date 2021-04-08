@@ -37,10 +37,6 @@ You can add up to 30 aliases for each user, at no extra cost.
     At the top, click Add people and groups and enter the names or email addresses of the people or groups you want to add.
 
 (Optional) To change the access level of a user or remove them from the shared drive, next to the user, click the Down arrow "" and choose an option.
-
 Note: If you remove all members from a shared drive, the shared drive remains but is not accessible. To restore access to the files, add new members to the shared drive.
-(Optional) To add new members:
 
-    At the top, click Add people and groups and enter the names or email addresses of the people or groups you want to add.
-
-    Tip: When adding multiple members, use Google Groups to make sure you Avoid exceeding limits
+Tip: When adding multiple members, use Google Groups to make sure you Avoid exceeding limits
